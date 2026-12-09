@@ -1,0 +1,128 @@
+import { Experience } from "@/lib/types";
+
+export const experiences: Experience[] = [
+  {
+    id: "biendesdar",
+    organization: "BienesDar",
+    role: "Digital Projects Analyst",
+    location: "Spain (Remote)",
+    period: "2023 — Present",
+    current: true,
+    description:
+      "Contributing to digital initiatives, platform development, project coordination and automation for a nonprofit organisation based in Spain. Leading the development of digital mobility solutions and social media automation workflows.",
+    highlights: [
+      "Built CompartirCoche, a carpooling platform connecting rural villages to cities in Spain",
+      "Developed SIS Platform, a schema-driven questionnaire and reporting platform",
+      "Created automated social media publishing workflow using Make.com, Google Sheets and AI-assisted image generation",
+      "Reduced manual publishing activities and improved consistency of social media operations",
+    ],
+    projects: [
+      {
+        slug: "compartircoche",
+        title: "CompartirCoche",
+        category: "bienesdar",
+        shortDescription: "A carpooling service for villages in rural Spain, where the nearest bus can be hours away.",
+        problem: "Rural communities in Spain lack reliable public transport. People in villages of 400+ need a way to reach cities for work, healthcare and daily needs.",
+        role: "Full-stack development, platform architecture, routing algorithm implementation",
+        technologies: ["PHP", "WordPress", "REST API", "OSRM Routing", "MariaDB", "Vanilla JS"],
+        results: [
+          "8,789 municipalities mapped",
+          "Routes cached for performance",
+          "Free by default — no platform fees",
+        ],
+        thumbnail: "/images/projects/compartircoche-thumb.jpg",
+        links: [
+          { label: "Visit Live Site →", url: "https://www.bienesdar.org/compartircoche/", primary: true, external: true },
+          { label: "Code →", url: "https://github.com/leokariuki/compartircoche", external: true },
+        ],
+        featured: true,
+        order: 1,
+      },
+      {
+        slug: "sis-platform",
+        title: "SIS Platform",
+        category: "bienesdar",
+        shortDescription: "A schema-driven questionnaire platform with competency scoring, personalised PDF reports and admin analytics.",
+        problem: "Leysin American School needed a long-form assessment that doesn't feel overwhelming, with automated scoring and reporting.",
+        role: "Full-stack development, PDF generation, dashboard architecture",
+        technologies: ["TypeScript", "Next.js", "React", "PDF Generation (@react-pdf/renderer)", "Zod"],
+        results: [
+          "One question per screen UX",
+          "Seven competencies scored automatically",
+          "Personalised PDF reports per student",
+          "Cohort dashboard for advisers",
+        ],
+        thumbnail: "/images/projects/sis-platform-thumb.jpg",
+        links: [
+          { label: "Code →", url: "https://github.com/leokariuki/sis-questionnaire-platform", external: true },
+        ],
+        featured: true,
+        order: 2,
+      },
+      {
+        slug: "social-media-automation",
+        title: "Social Media Publisher Automation",
+        category: "bienesdar",
+        shortDescription: "Automated social media publishing workflow using Make.com, Google Sheets and AI-assisted image generation.",
+        problem: "Team spent hours manually publishing content across multiple platforms each week.",
+        role: "Workflow architecture, Make.com scenario design, API integrations, AI image generation pipeline",
+        technologies: ["Make.com", "Google Sheets API", "REST APIs", "OAuth", "AI Image Generation (Midjourney/DALL-E)"],
+        results: [
+          "Spreadsheet-based content management",
+          "Automated publishing to LinkedIn, Facebook, Instagram, Bluesky",
+          "AI-assisted visual content generation",
+          "Status, live URLs and timestamps written back to sheet",
+          "Hours of manual posting removed weekly",
+        ],
+        thumbnail: "/images/projects/social-automation-thumb.jpg",
+        images: [
+          "/images/projects/social-publishing-overview.png",
+          "/images/projects/social-publishing-routing.png",
+        ],
+        links: [
+          { label: "Code →", url: "https://github.com/leokariuki/BienesDar-Social-Media-Publisher", external: true },
+        ],
+        featured: true,
+        order: 3,
+      },
+    ],
+    order: 1,
+  },
+  {
+    id: "cue",
+    organization: "Commission for University Education (CUE), Kenya",
+    role: "Data Analyst Intern — Quality Audit Department",
+    location: "Nairobi, Kenya",
+    period: "April 2024 — April 2025",
+    current: false,
+    description:
+      "Applied data analytics to improve institutional processes and operational efficiency. Achieved a 67% reduction in reporting turnaround time through data and workflow improvements.",
+    highlights: [
+      "67% reduction in reporting turnaround time (6 weeks → 2 weeks)",
+      "SQL-based data extraction, transformation and analysis",
+      "Tableau dashboards and executive KPI reporting",
+      "University quality audit data analysis",
+      "Supported evidence-based institutional decision-making",
+      "Developed AI-assisted workflow for processing audit responses",
+    ],
+    order: 2,
+  },
+  {
+    id: "humansignal",
+    organization: "HumanSignal",
+    role: "AI Reviewer",
+    location: "Remote",
+    period: "2023 — Present",
+    current: true,
+    description:
+      "Reviewing AI-generated outputs, annotations and models to support the development and evaluation of AI systems. Contributing to responsible AI development through quality assurance.",
+    highlights: [
+      "Reviewing AI-generated outputs for quality and accuracy",
+      "Evaluating annotations and labelled datasets",
+      "Assessing model responses and identifying inconsistencies",
+      "Supporting AI training and evaluation processes",
+      "Contributing to responsible and reliable AI system development",
+    ],
+    order: 3,
+  },
+];
