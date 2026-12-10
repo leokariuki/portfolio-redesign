@@ -6,7 +6,7 @@ export const experiences: Experience[] = [
     organization: "BienesDar",
     role: "Digital Projects Analyst",
     location: "Spain (Remote)",
-    period: "2023 — Present",
+    period: "2023 - Present",
     current: true,
     description:
       "Contributing to digital initiatives, platform development, project coordination and automation for a nonprofit organisation based in Spain. Leading the development of digital mobility solutions and social media automation workflows.",
@@ -28,7 +28,7 @@ export const experiences: Experience[] = [
         results: [
           "8,789 municipalities mapped",
           "Routes cached for performance",
-          "Free by default — no platform fees",
+          "Free by default - no platform fees",
         ],
         thumbnail: "/images/projects/compartircoche-thumb.jpg",
         links: [
@@ -91,9 +91,9 @@ export const experiences: Experience[] = [
   {
     id: "cue",
     organization: "Commission for University Education (CUE), Kenya",
-    role: "Data Analyst Intern — Quality Audit Department",
+    role: "Data Analyst Intern - Quality Audit Department",
     location: "Nairobi, Kenya",
-    period: "April 2024 — April 2025",
+    period: "April 2024 - April 2025",
     current: false,
     description:
       "Applied data analytics to improve institutional processes and operational efficiency. Achieved a 67% reduction in reporting turnaround time through data and workflow improvements.",
@@ -112,7 +112,7 @@ export const experiences: Experience[] = [
     organization: "HumanSignal",
     role: "AI Reviewer",
     location: "Remote",
-    period: "2023 — Present",
+    period: "2023 - Present",
     current: true,
     description:
       "Reviewing AI-generated outputs, annotations and models to support the development and evaluation of AI systems. Contributing to responsible AI development through quality assurance.",

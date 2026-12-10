@@ -14,7 +14,7 @@ export function FeaturedWork() {
   return (
     <Section id="work" className="border-t border-line-soft">
       <Container>
-        <SectionHeader title="Selected Work" subtitle="Most recent first — 01 to 03" />
+        <SectionHeader title="Selected Work" />
 
         <div className="space-y-0">
           {featuredProjects.map((project, index) => (
@@ -48,7 +48,7 @@ export function FeaturedWork() {
 
                 <div className={`md:col-span-5 ${index % 2 === 1 ? "md:col-start-1" : "md:col-start-8"}`}>
                   <CardBody className="p-0">
-                    <Label className="text-faint mb-4">0{index + 1} — {index === 0 ? "Most recent" : ""}</Label>
+                    <Label className="text-faint mb-4">0{index + 1}</Label>
 
                     {project.chip && (
                       <span className="chip mb-4">

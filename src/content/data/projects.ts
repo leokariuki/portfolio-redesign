@@ -3,7 +3,7 @@ import { Project, ProjectCategoryConfig } from "@/lib/types";
 export const projectCategories: ProjectCategoryConfig[] = [
   {
     id: "bienesdar",
-    title: "BIENESDAR — DIGITAL PROJECTS & AUTOMATION",
+    title: "BIENESDAR - DIGITAL PROJECTS & AUTOMATION",
     description: "Digital solutions, automation, project implementation and practical organisational impact for a nonprofit in Spain.",
     order: 1,
   },
@@ -39,9 +39,9 @@ export const projects: Project[] = [
     technologies: ["PHP", "WordPress", "REST API", "OSRM Routing", "MariaDB", "Vanilla JS"],
     results: [
       "8,789 municipalities mapped across Spain",
-      "Routes cached for performance — not re-fetched on every search",
-      "Free by default — no platform fees unless driver chooses to share fuel costs",
-      "Matches along the whole route, not just start/end — passenger in Venturada finds driver going Aranda de Duero to Madrid passing 501m from their door",
+      "Routes cached for performance - not re-fetched on every search",
+      "Free by default - no platform fees unless driver chooses to share fuel costs",
+      "Matches along the whole route, not just start/end - passenger in Venturada finds driver going Aranda de Duero to Madrid passing 501m from their door",
     ],
     facts: [
       { label: "Municipalities mapped", value: "8,789" },
@@ -62,18 +62,18 @@ export const projects: Project[] = [
   },
   {
     slug: "sis-platform",
-    title: "SIS Platform — Questionnaire & Reporting",
+    title: "SIS Platform - Questionnaire & Reporting",
     category: "bienesdar",
-    shortDescription: "A long assessment that doesn't feel like one — and a personal report at the end of it.",
+    shortDescription: "A long assessment that doesn't feel like one - and a personal report at the end of it.",
     problem: "Leysin American School Summer Experience needed a 28-question competency assessment that doesn't overwhelm students, with automated scoring and personalised PDF reports for each student plus cohort analytics for advisers.",
     role: "Full-stack development, PDF generation pipeline, dashboard architecture, schema-driven questionnaire engine",
     technologies: ["TypeScript", "Next.js", "React", "PDF Generation (@react-pdf/renderer)", "Zod", "React Hook Form"],
     results: [
-      "One question per screen UX — reduces cognitive load",
+      "One question per screen UX - reduces cognitive load",
       "Seven competencies scored automatically from responses",
       "Personalised PDF report generated per student",
       "Adviser dashboard with cohort-wide analytics in one view",
-      "Schema-driven — new questionnaires deploy without code changes",
+      "Schema-driven - new questionnaires deploy without code changes",
     ],
     facts: [
       { label: "Questions", value: "28" },
@@ -101,7 +101,7 @@ export const projects: Project[] = [
     role: "Workflow architecture, Make.com scenario design, REST API integrations, OAuth setup, AI image generation pipeline",
     technologies: ["Make.com", "Google Sheets API", "REST APIs", "OAuth 2.0", "AI Image Generation"],
     results: [
-      "Spreadsheet-based content management — team uses familiar tool",
+      "Spreadsheet-based content management - team uses familiar tool",
       "Automated daily publishing to 4 platforms (LinkedIn, Facebook, Instagram, Bluesky)",
       "AI-assisted visual content generation for each post",
       "Status, live URLs and timestamps written back to sheet automatically",
@@ -205,7 +205,7 @@ export const projects: Project[] = [
   },
   {
     slug: "chicago-crashes",
-    title: "Chicago Car Crashes — XGBoost",
+    title: "Chicago Car Crashes - XGBoost",
     category: "data-science-ml",
     shortDescription: "Compares logistic regression, random forest and XGBoost to predict primary crash cause.",
     problem: "Road safety teams need to target interventions. Predicting crash causes from incident data enables proactive safety measures.",
@@ -257,7 +257,7 @@ export const projects: Project[] = [
     slug: "cbk-policy-assistant",
     title: "CBK Policy Assistant",
     category: "ai-research",
-    shortDescription: "Ask the Central Bank of Kenya a question in plain English — get an answer that shows its sources.",
+    shortDescription: "Ask the Central Bank of Kenya a question in plain English - get an answer that shows its sources.",
     problem: "Monetary policy lives in hundreds of pages of official PDFs that almost nobody reads. Stakeholders need accessible answers with verifiable citations.",
     role: "RAG system design, vector search implementation, citation pipeline, refusal logic for hallucination prevention",
     technologies: ["Python", "LLMs", "RAG", "Vector Search", "Streamlit"],

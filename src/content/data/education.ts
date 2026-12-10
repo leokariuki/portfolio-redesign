@@ -5,7 +5,7 @@ export const education: Education[] = [
     id: "msc-data-science",
     degree: "MSc Data Science",
     institution: "University of East London (UEL)",
-    period: "2023 — Present",
+    period: "2023 - Present",
     current: true,
     description: "Advanced analytics, machine learning and AI research. Complementing practical AI research interests and professional work.",
     order: 1,
@@ -23,7 +23,7 @@ export const education: Education[] = [
     id: "bcom",
     degree: "Bachelor of Commerce",
     institution: "KCA University",
-    period: "2018 — 2021",
+    period: "2018 - 2021",
     current: false,
     description: "Business foundation with focus on analytical methods and quantitative analysis.",
     order: 3,
@@ -46,7 +46,7 @@ export const researchInterests: ResearchInterest[] = [
   {
     id: "ai-evaluation",
     title: "AI Model Evaluation and Performance",
-    description: "Building rigorous evaluation frameworks for AI systems — measuring reliability, bias, and real-world effectiveness.",
+    description: "Building rigorous evaluation frameworks for AI systems - measuring reliability, bias, and real-world effectiveness.",
     order: 3,
   },
   {

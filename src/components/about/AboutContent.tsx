@@ -33,22 +33,25 @@ export function AboutContent() {
                 <div>
                   <Label className="mb-3">Currently</Label>
                   <p className="text-body-md text-muted leading-relaxed">
-                    Digital Project Analyst at BienesDar.org, a social-impact organisation in Spain — building the automation,
-                    reporting and now the carpooling platform that a small non-technical team can run themselves.
+                    Digital Projects Analyst at BienesDar.org (Spain) - building digital mobility platforms,
+                    automation workflows and reporting systems for a social-impact nonprofit. Leading development of
+                    CompartirCoche, a carpooling platform connecting 8,700+ Spanish municipalities, and a Make.com-powered
+                    social media automation publishing to 4 platforms daily.
                   </p>
                 </div>
                 <div>
                   <Label className="mb-3">Studying</Label>
                   <p className="text-body-md text-muted leading-relaxed">
-                    MSc Data Science at the University of East London, alongside deliberate, continuous work on where LLM
-                    and retrieval-based systems are genuinely useful — and where they are not.
+                    MSc Data Science at the University of East London. Researching applied ML, LLM evaluation frameworks
+                    and RAG systems - bridging academic rigour with production-grade AI deployment.
                   </p>
                 </div>
                 <div>
                   <Label className="mb-3">Focus</Label>
                   <p className="text-body-md text-muted leading-relaxed">
                     Machine learning, NLP and RAG applications, plus the dashboards and workflows that put a result in front
-                    of the person who has to act on it.
+                    of the person who has to act on it. Specialising in: predictive analytics, AI model evaluation,
+                    end-to-end ML pipelines, and automation that augments (not replaces) human decision-making.
                   </p>
                 </div>
                 <div>
@@ -79,7 +82,7 @@ export function AboutContent() {
 
       <Section id="experience" className="border-t border-line-soft bg-ink/30">
         <Container>
-          <SectionHeader title="Professional Experience" subtitle="Chronological — most recent first" />
+          <SectionHeader title="Professional Experience" subtitle="Chronological - most recent first" />
 
           <div className="space-y-8">
             {experiences.map((exp, expIndex) => (

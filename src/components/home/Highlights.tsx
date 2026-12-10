@@ -28,7 +28,7 @@ const highlights: HighlightStat[] = [
   {
     value: "1",
     label: "International Nonprofit",
-    description: "BienesDar, Spain — digital projects, platform development and automation",
+    description: "BienesDar, Spain - digital projects, platform development and automation",
   },
 ];
 

@@ -141,10 +141,6 @@ export function PublicationsContent() {
                   <Heading level={2} className="text-bone mb-4">
                     Exploring ideas at the intersection of data, artificial intelligence and technology.
                   </Heading>
-                  <p className="text-body-lg text-muted max-w-2xl mx-auto mb-8">
-                    New insights and articles coming soon on AI research, machine learning, data analytics,
-                    automation workflows and digital transformation.
-                  </p>
                   <div className="flex flex-wrap justify-center gap-3">
                     <a
                       href="https://medium.com/@leokariuki"
@@ -165,10 +161,6 @@ export function PublicationsContent() {
               <Heading level={2} className="text-bone mb-4">
                 Exploring ideas at the intersection of data, artificial intelligence and technology.
               </Heading>
-              <p className="text-body-lg text-muted max-w-2xl mx-auto mb-8">
-                New insights and articles coming soon on AI research, machine learning, data analytics,
-                automation workflows and digital transformation.
-              </p>
               <div className="flex flex-wrap justify-center gap-3">
                 <a
                   href="https://medium.com/@leokariuki"

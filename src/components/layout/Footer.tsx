@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { GithubIcon, LinkedinIcon, MediumIcon, MailIcon, MapPinIcon } from "@/components/ui/SocialIcons";
+import { GithubIcon, LinkedinIcon, MediumIcon, MailIcon } from "@/components/ui/SocialIcons";
 import { siteConfig } from "@/content/data/site";
 import { Container } from "@/components/ui/Container";
 import { Label } from "@/components/ui/Heading";
@@ -12,16 +12,12 @@ export function Footer() {
       <Container>
         <div className="py-12 md:py-16 flex flex-col md:flex-row items-center md:items-start justify-between gap-8">
           <div className="flex flex-col items-center md:items-start gap-4 text-center md:text-left">
-            <Link href="/" className="flex items-center gap-2" aria-label="Leo Kariuki — Home">
+            <Link href="/" className="flex items-center gap-2" aria-label="Leo Kariuki - Home">
               <span className="font-mono text-mono-sm text-bone">Leo Kariuki</span>
               <Label className="text-faint">Data & AI</Label>
             </Link>
             <p className="label text-faint max-w-xs">
-              © {currentYear} Leo Kariuki · Open to data science, AI & analytics roles
-            </p>
-            <p className="label text-faint flex items-center gap-1">
-              <MapPinIcon size={14} className="w-3 h-3" aria-hidden="true" />
-              1.2921° S, 36.8219° E
+              © {currentYear} Leo Kariuki
             </p>
           </div>
 

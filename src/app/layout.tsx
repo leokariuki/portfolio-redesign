@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "Leo Kariuki — Data Scientist | Data Analyst | AI Researcher",
+    default: "Leo Kariuki - Data Scientist | Data Analyst | AI Researcher",
     template: "%s | Leo Kariuki",
   },
   description: "I explore how data, machine learning and artificial intelligence can be applied to solve real-world problems. My work spans predictive analytics, AI research, model evaluation and digital automation.",
@@ -17,20 +17,20 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://leokariuki.com",
     siteName: "Leo Kariuki",
-    title: "Leo Kariuki — Data Scientist | Data Analyst | AI Researcher",
+    title: "Leo Kariuki - Data Scientist | Data Analyst | AI Researcher",
     description: "I explore how data, machine learning and artificial intelligence can be applied to solve real-world problems.",
     images: [
       {
         url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Leo Kariuki — Data Scientist | Data Analyst | AI Researcher",
+        alt: "Leo Kariuki - Data Scientist | Data Analyst | AI Researcher",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Leo Kariuki — Data Scientist | Data Analyst | AI Researcher",
+    title: "Leo Kariuki - Data Scientist | Data Analyst | AI Researcher",
     description: "I explore how data, machine learning and artificial intelligence can be applied to solve real-world problems.",
     images: ["/images/og-image.jpg"],
     creator: "@leokariuki",

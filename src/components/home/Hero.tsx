@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { GithubIcon, LinkedinIcon, MediumIcon, MapPinIcon } from "@/components/ui/SocialIcons";
+import { GithubIcon, LinkedinIcon, MediumIcon } from "@/components/ui/SocialIcons";
 import { heroContent } from "@/content/data/site";
 import { Container } from "@/components/ui/Container";
 import { Heading, Label } from "@/components/ui/Heading";
@@ -107,28 +107,20 @@ export function Hero() {
       <div className="relative z-10 w-full">
         <Container>
           <div className="hero-inner pb-[clamp(40px,7vh,90px)]">
-            <Label className="text-bone-dim">Data Scientist &amp; AI Engineer — Nairobi</Label>
+            <Label className="text-bone-dim">Data Scientist &amp; AI Engineer - Nairobi</Label>
 
             <Heading level={1} className="mt-5 max-w-[16ch] text-bone text-balance">
-              Turning complex data into decisions people can <em className="font-prose italic font-light text-mint">act on</em>.
+              Bridging data science &amp; AI to create systems that decide and act.
             </Heading>
 
             <p className="lede mt-7 max-w-[52ch] text-bone-dim">
-              I build machine learning, NLP and LLM systems — and the quiet automation around them —
+              I build machine learning, NLP and LLM systems and the quiet automation around them
               so a team stops guessing and starts deciding. Lately that has meant a carpooling service
               for villages in rural Spain.
             </p>
 
             <div className="hero-meta mt-10 flex flex-wrap items-center gap-3 md:gap-8 pt-6 border-t border-line">
-              <span className="label flex items-center gap-2 text-bone-dim">
-                <span className="dot" style={{ animation: "none" }} />
-                Open to work &amp; collaborations
-              </span>
               <span className="label text-bone-dim">MSc Data Science · University of East London</span>
-              <span className="label text-bone-dim flex items-center gap-1">
-                <MapPinIcon size={14} className="w-3 h-3" aria-hidden="true" />
-                1.2921° S, 36.8219° E
-              </span>
             </div>
 
             <div className="mt-12 flex flex-wrap items-center gap-4 md:gap-8">

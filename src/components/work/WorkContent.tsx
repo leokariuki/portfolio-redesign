@@ -13,7 +13,7 @@ export function WorkContent() {
     <>
       <Section id="work" className="border-t border-line-soft">
         <Container>
-          <SectionHeader title="Work / Projects" subtitle="Organised by category — most recent first" />
+          <SectionHeader title="Work / Projects" subtitle="Organised by category - most recent first" />
 
           {projectCategories.map((category, catIndex) => (
             <div key={category.id} className="reveal mb-16 md:mb-20" style={{ transitionDelay: `${catIndex * 200}ms` }}>

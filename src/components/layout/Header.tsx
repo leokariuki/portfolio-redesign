@@ -27,7 +27,7 @@ export function Header() {
     >
       <Container>
         <nav className="flex items-center justify-between gap-6 py-4" role="navigation" aria-label="Main navigation">
-          <Link href="/" className="flex items-center gap-2" aria-label="Leo Kariuki — Home">
+          <Link href="/" className="flex items-center gap-2" aria-label="Leo Kariuki - Home">
             <span className="font-mono text-mono-sm text-bone">Leo Kariuki</span>
             <Label className="text-faint">Data & AI</Label>
           </Link>
