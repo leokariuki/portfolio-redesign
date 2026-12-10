@@ -29,7 +29,18 @@ export function AboutContent() {
                 I build for the moment someone decides.
               </p>
 
-              <div className="reveal grid grid-cols-2 gap-6 md:gap-8" style={{ transitionDelay: "200ms" }}>
+              <div className="reveal grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8" style={{ transitionDelay: "200ms" }}>
+                <div className="md:col-span-2">
+                  <p className="text-body-lg text-bone leading-relaxed mb-6">
+                    I&apos;m a data scientist and AI researcher with a strong foundation in business and commerce. I build intelligent systems that turn complex data into clear decisions and practical automations.
+                  </p>
+                  <p className="text-body-lg text-bone leading-relaxed mb-6">
+                    My business background shapes how I approach analytics. I focus on using data and AI to streamline real processes, reduce manual work and improve how decisions get made.
+                  </p>
+                  <p className="text-body-lg text-bone leading-relaxed">
+                    I research AI daily and share my thoughts through publications, staying close to both the technical and practical sides of the field.
+                  </p>
+                </div>
                 <div>
                   <Label className="mb-3">Currently</Label>
                   <p className="text-body-md text-muted leading-relaxed">
