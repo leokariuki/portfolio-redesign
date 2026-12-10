@@ -1,0 +1,9 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /static/
+Disallow: /*.json$
+
+Host: https://leokariuki.com
+Sitemap: https://leokariuki.com/sitemap.xml

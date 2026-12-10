@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#123240"/>
+  <text x="320" y="210" font-family="system-ui" font-size="24" fill="#8FC4D8" text-anchor="middle" dominant-baseline="middle">EV Insights</text>
+  <text x="320" y="250" font-family="system-ui" font-size="14" fill="#8FC4D880" text-anchor="middle" dominant-baseline="middle">Dashboard</text>
+</svg>

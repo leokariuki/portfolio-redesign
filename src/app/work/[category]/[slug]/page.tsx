@@ -1,11 +1,19 @@
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getProjectBySlug, getProjectsByCategory, projectCategories } from "@/content/data/projects";
+import { getProjectBySlug, getProjectsByCategory, projectCategories, projects } from "@/content/data/projects";
 import { MainLayout } from "@/components/layout/MainLayout";
 import { ProjectDetail } from "@/components/work/ProjectDetail";
 
 interface Props {
   params: Promise<{ category: string; slug: string }>;
+}
+
+export async function generateStaticParams() {
+  const params = projects.map((project) => ({
+    category: project.category,
+    slug: project.slug,
+  }));
+  return params;
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
